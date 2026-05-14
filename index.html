@@ -1,0 +1,74 @@
+<!--
+To change this template, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MatrixCal</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <script type="text/javascript" src="assets/js/calculation.js"></script>
+        <script type="text/javascript" src="assets/js/operation_extension.js"></script>
+        <link rel="stylesheet" href="assets/css/cal_style.css" />
+    </head>
+    <body>
+        <div id="header">
+            <span id="img_logo"><img src="assets/images/logo.png" alt="logo" /></span>
+            <span id="head_title">MatrixCal</span>
+        </div>
+        <div id="wrapper">
+            <div id="how_to">
+                <h1>MatrixCal</h1>
+                <p>
+                    Aplikasi sederhana untuk melakukan komputasi sederhana pada matrix.
+                    Perkalian matrix dengan matrix & skalar dengan matrix, penjumlahan matrix,
+                    pengurangan matrix, pencarian determinan, pencarian invers, pencarian, rank,
+                    dan transpose matrix.
+                </p>
+                <h1>Cara menggunakan</h1>
+                <p>
+                    Aktifkan javascript pada browser agar aplikasi ini bisa berjalan. <br />
+                    <br />
+                    Klik add Matrix pada daftar matric untuk menambahkan matrix baru.
+                    Isikan elemen-elemen matrix di dalamnya dipisahkan dengan 1 spasi. Tiap Matrix akan memiliki
+                    variabel yang sudah tertera dengan huruf kapital. Kemudian masukkan
+                    operasi perhitungan di dalam bagian Kalkulasi.<br />
+                    <br />
+                    Berikut ini operasi yang bisa digunakan di proses kalkulasi.
+                </p>
+                <ul>
+                    <li>&lt;operand&gt;+&lt;operand&gt; untuk operasi penjumlahan</li>
+                    <li>&lt;operand&gt;-&lt;operand&gt; untuk operasi penjumlahan</li>
+                    <li>&lt;operand&gt;*&lt;operand&gt; untuk operasi penjumlahan</li>
+                    <li>d(&lt;operand&gt;) untuk operasi determinan. contoh d(A) adalah determinan dari A</li>
+                    <li>i(&lt;operand&gt;) untuk operasi inverse. contoh i(A) adalah invers dari A</li>
+                    <li>r(&lt;operand&gt;) untuk operasi rank. contoh r(A) adalah rank dari A</li>
+                    <li>t(&lt;operand&gt;) untuk operasi transpose. contoh t(A) adalah transpose dari A</li>
+                </ul>
+                <p>Disarankan untuk memasukkan nilai skalar ke dalam variabel.</p>
+            </div>
+            <div id="engine">
+                
+            <div id="matrices_wrapper">
+                <h2>Daftar Matrix</h2>
+                <div><button onclick="createMatrix();">Add Matrix</button></div>
+                <div id="matrices">
+                    
+                </div>
+            </div>
+            <table id="calculation">
+                <tr><td colspan="2"><h2>Kalkulasi</h2></td></tr>
+                <tr>
+                    <td><input type="text" id="operation"/></td>
+                    <td><button onclick="calculate();">Calculate</button></td>
+                </tr>
+            </table>
+            <div id='result_wrapper'>
+                <div><h2>Result</h2></div>
+            </div>
+            </div>
+        </div>
+
+        <script type="text/javascript" src="assets/js/matrix_cal.js"></script>
+    </body>
+</html>

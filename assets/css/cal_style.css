@@ -1,0 +1,136 @@
+/* 
+    Document   : cal_style
+    Created on : Apr 28, 2013, 8:50:32 PM
+    Author     : trognon
+    Description:
+        Purpose of the stylesheet follows.
+*/
+
+body {
+    margin: 0;
+    background-color: #99aabb;
+    font-family: sans-serif;
+}
+
+#wrapper {
+    position: static;
+    text-align: justify;
+    margin: 0 150px;
+    min-height: 100%;
+    background-color: mintcream;
+    padding: 15px 50px;
+}
+
+input[type='text'] {
+    max-height: 25px;
+    min-width: 400px;
+}
+
+#notif {
+    position: static;
+    margin: auto;
+    padding: 10px;
+    min-width: 400px;
+    max-width: 100px;
+    text-align: center;
+    background: cornflowerblue;
+    color: white;
+    border-radius: 5px;
+}
+
+#close {
+    position: relative;
+    margin: 0 0 auto auto;
+    height: 26px;
+    width: 26px;
+}
+
+#close:hover {
+    cursor: pointer;
+}
+
+#mutescreen {
+    position: fixed;
+    top:0;
+    bottom: 0;
+    left: 0;
+    right:0;
+    background: #101010;
+    opacity: 0.5;
+}
+
+#result {
+    margin: auto;
+    font-family: monospace;
+    font-size: 14px;
+    padding: 3px 3px;
+    text-align: center;
+}
+
+#result_wrapper, #how_to {
+    background: #315488;
+    color: white;
+    min-height: 100px;
+}
+
+#result_wrapper, #calculation, #matrices_wrapper, #how_to {
+    border-radius: 15px;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 800px;
+}
+
+#how_to {
+    margin-top: 100px;
+}
+
+#header {
+    position: fixed;
+    max-height: 70px;
+    right: 0;
+    left: 0;
+    padding: 15px 10px;
+    background-color: #214478;
+    margin: 0;
+}
+
+#img_logo, #head_title {
+    position: relative;
+    margin: auto 10px;
+}
+
+#head_title {
+    color: white;
+    font-size: 50px;
+}
+
+#calculation {
+    color: white;
+    background-color: #214478;
+}
+
+#matrices_wrapper {
+    text-align: center;
+    color:white;
+    background-color: #214478;
+}
+
+.matrix {
+    min-height: 100px;
+    min-width: 75px;
+    position: static;
+}
+
+.var_matrix {
+    position: relative;
+}
+
+.matrix_wrapper {
+    
+}
+
+.cell {
+    min-height: 15px;
+    min-width: 15px;
+    padding: 5px;
+}
