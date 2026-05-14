@@ -109,6 +109,11 @@ input[type='text'] {
     background-color: #214478;
 }
 
+#matrices {
+  display: flex;
+  flex-wrap: wrap;
+}
+
 #matrices_wrapper {
     text-align: center;
     color:white;
@@ -126,7 +131,7 @@ input[type='text'] {
 }
 
 .matrix_wrapper {
-    
+    flex: 1 1 auto;
 }
 
 .cell {
